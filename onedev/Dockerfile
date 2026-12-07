@@ -1,4 +1,4 @@
-ARG ONEDEV_VERSION=17.2.6
+ARG ONEDEV_VERSION=17.2.9
 FROM 1dev/server:${ONEDEV_VERSION}
 
 RUN apt-get update \

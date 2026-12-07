@@ -1,5 +1,5 @@
 name: OneDev
-version: "17.2.6"
+version: "17.2.9"
 slug: onedev
 description: Self-hosted Git server with CI/CD, kanban and code search
 url: https://github.com/BlueEyedFox/ha-addons/tree/main/onedev

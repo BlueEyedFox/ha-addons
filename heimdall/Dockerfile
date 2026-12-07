@@ -1,4 +1,4 @@
-ARG HEIMDALL_VERSION=2.8.4
+ARG HEIMDALL_VERSION=2.8.5
 FROM linuxserver/heimdall:${HEIMDALL_VERSION}
 
 RUN apk add --no-cache jq

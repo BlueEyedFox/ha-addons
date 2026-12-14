@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.1.10.1
+
+- Update auf `1dev/agent:latest` (`a587974bdedd`)
+
 ## 4.1.10
 
 - Update auf `1dev/agent:latest` (`0d704c63cceb`)

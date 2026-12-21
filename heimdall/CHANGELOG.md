@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.8.6
+
+- Update auf `linuxserver/heimdall:2.8.6`
+
 ## 2.8.5
 
 - Update auf `linuxserver/heimdall:2.8.5`
